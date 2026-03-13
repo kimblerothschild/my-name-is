@@ -1,0 +1,12 @@
+{
+  "name": "punjab-book-depot",
+  "version": "1.0.0",
+  "description": "Punjab Book Depot website with visitor IP logging",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
